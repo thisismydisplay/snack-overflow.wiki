@@ -10,3 +10,11 @@ Snack Overflow, a Stack Overflow clone, is a community website for users to ask 
 * Logged in users are directed to Top Questions.
 * Logged out users are taken to splash/search page.
 
+## 2. Hosting on Heroku
+
+***
+
+## 3. 
+***
+
+
