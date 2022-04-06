@@ -261,7 +261,7 @@
 </tbody>
 </table>
 
-##comment_votes
+## comment_votes
 <table role="table">
 <thead>
 <tr>
