@@ -38,7 +38,7 @@ This page displays the ten most recent questions and their votes, as well as a n
 Route to page:
 * `GET /`
 
-## /question/
+## /question
 Route to page (form to submit question):
 * `GET /question`
 
