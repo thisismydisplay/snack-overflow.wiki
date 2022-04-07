@@ -28,7 +28,6 @@ Route from page:
 * `POST /signup`
 
 ## /logout
-This page displays a signup form.
 
 Route from page (redirects to '/'):
 * `POST /logout`
