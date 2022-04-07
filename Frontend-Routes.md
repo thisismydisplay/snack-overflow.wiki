@@ -14,6 +14,7 @@ This page displays a log in form
 
 Route to page:
 * `GET /login`
+
 Route from page:
 * `POST /login`
 
@@ -22,6 +23,7 @@ This page displays a signup form.
 
 Route to page:
 * `GET /signup`
+
 Route from page:
 * `POST /signup`
 
@@ -56,6 +58,7 @@ Routes from page:
 ## /question/:id/answer
 Route to page (form to submit answer):
 * `GET /question/:id/answer`
+
 Route from page (submit answer, redirect to /question/:id):
 * `POST /question/:id/answer`
 
