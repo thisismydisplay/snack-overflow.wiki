@@ -53,6 +53,8 @@ Route to page:
 Routes from page:
 * `POST /question/:id/upvote`
 * `POST /question/:id/downvote`
+* `POST /question/:id/delete`
+* `POST /question/:id/edit`
 
 ## /question/:id/answer
 Route to page (form to submit answer):
@@ -60,6 +62,7 @@ Route to page (form to submit answer):
 
 Route from page (submit answer, redirect to /question/:id):
 * `POST /question/:id/answer`
+
 
 ## /answer/:id
 
@@ -69,6 +72,8 @@ Route to page:
 Routes from page:
 * `POST /answer/:id/upvote`
 * `POST /answer/:id/downvote`
+* `DELETE /api/answers/:id`
+* `POST /answer/:id/edit`
 
 ## /result
 Route to page:
