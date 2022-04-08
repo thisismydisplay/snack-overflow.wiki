@@ -52,3 +52,4 @@ Snack Overflow, a Stack Overflow clone, is a community website for users to ask 
 * 'Code Snippets' as formatted blocks
 * Edit and Delete Questions, Answers, and Comments
 * Dynamic Search
+* Additional API routes and dynamic page content for CRUD operations
