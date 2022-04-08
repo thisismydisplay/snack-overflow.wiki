@@ -27,6 +27,7 @@ Acceptance Criteria:
 ## D - As a logged in user, I can delete my own questions so that I can remove my embarrassing post history and make myself seem smarter than I am.
 Acceptance Criteria:
 * As a logged in user, questions I have posted will have an delete button beneath them.
+* Clicking the delete button will ask the user to confirm.
 * Clicking the delete button will delete the question in the database and route the user to /
 
 
