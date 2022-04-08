@@ -64,7 +64,7 @@ Acceptance Criteria:
 # Upvote / Downvote Answer
 ## C - As a logged in user, I can add an upvote or downvote to an answer to express my valuable, weighty and important opinion of the proposed solution.
 Acceptance Criteria:
-* When the user clicks an arrow, a check will be performed to determine if the user already has a stored vote for the clicked resource to determine whether a new vote is created or if an existing one is updated/deleted.
+* When the user clicks an arrow, a database check will be performed to determine if the user already has a stored vote for the clicked resource to determine whether a new vote is created or if an existing one is updated/deleted.
 
 * Clicking an up-arrow will increase the counter by one and create a new answer_vote in the database (isUpvote: true), without refreshing the page.
 * Clicking a down arrow will decrease the counter by one and create a new answer_vote in the database (isUpvote: false), without refreshing the page.
@@ -78,7 +78,7 @@ Acceptance Criteria:
 ## U/D - As a logged in user, I can adjust an upvote or downvote I have made if I change my mind.
 Acceptance Criteria:
 * If logged in, I can click the highlighted arrow next to answer to remove my upvote or downvote.
-* When the user clicks an arrow, a check will be performed to determine if the user already has a stored vote for the clicked resource to determine whether a new vote is created or if an existing one is updated/deleted.
+* When the user clicks an arrow, a database check will be performed to determine if the user already has a stored vote for the clicked resource to determine whether a new vote is created or if an existing one is updated/deleted.
 * Upon removal of a vote, the arrow's background color will become grey and the counter will increment/decrement without refreshing the page.
 
  
