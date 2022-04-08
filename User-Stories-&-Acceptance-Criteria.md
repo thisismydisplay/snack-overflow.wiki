@@ -9,8 +9,7 @@ Acceptance Criteria:
 * Submitting the question form will cause the server to validate the form content and if validation checks are successful will route the user to /.
 * If form is invalid (e.g., empty), the user will be prompted to fix errors.
  
-## R - As a user, I can navigate to a page that displays all of the questions and also search for specific questions
-so that I can see all recent activity on the site.
+## R - As a user, I can navigate to a page that displays all of the questions and also search for specific questions so that I can see all recent activity on the site.
 Acceptance Criteria:
 * / displays a list of the ten most recent questions.
 * Clicking a question routes the user to /question/:id, a page showing that specific question and corresponding answers.
