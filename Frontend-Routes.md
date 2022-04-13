@@ -66,9 +66,6 @@ Route from page (submit answer, redirect to /question/:id):
 
 ## /answer/:id
 
-Route to page:
-* `GET /answer/:id`
-
 Routes from page:
 * `POST /answer/:id/upvote`
 * `POST /answer/:id/downvote`
