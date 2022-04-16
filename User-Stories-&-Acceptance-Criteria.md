@@ -11,7 +11,7 @@ Acceptance Criteria:
  
 ## R - As a user, I can navigate to a page that displays all of the questions and also search for specific questions so that I can see all recent activity on the site.
 Acceptance Criteria:
-* / displays a list of the ten most recent questions.
+* / displays a list of the most recent questions.
 * Clicking a question routes the user to /question/:id, a page showing that specific question and corresponding answers.
 * Search displays a list of questions that match the search criteria (see search feature).
 
@@ -48,10 +48,10 @@ Acceptance Criteria:
 ## U - As a logged in user, I can edit my own answers so that I can make changes as desired.
 Acceptance Criteria:
 * If logged in, an answer I have posted will have an edit button.
-* Clicking the edit button routes the user to /answer/:id/edit which has a form to edit the answer.
+* Clicking the edit button opens a form to edit the question.
 * The edit form will have a cancel and submit button.
-* The cancel button will not create a new answer and will route user to /question/:id.
-* Submitting the edit form will cause the server to validate the form content and if validation checks are successful will update the answer in the database and route the user to /question/:id.
+* The cancel button will not create a new answer.
+* Submitting the edit form will cause the server to validate the form content and if validation checks are successful will update the answer in the database and on the page.
 * If form is invalid (e.g., empty), the user will be prompted to fix errors.
 
 
@@ -86,5 +86,5 @@ Acceptance Criteria:
 ## C/R - I can search for questions that have been already been posted to see if a similar question already has an answer that is useful to me.
 Acceptance Criteria:
 * There should be a search-bar in the header of every page that can be used to search for questions.
-* A search will route to /result and display a list of semantically similar questions.
+* A search will dynamically display a list of semantically similar questions.
 
