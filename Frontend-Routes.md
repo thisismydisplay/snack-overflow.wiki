@@ -18,14 +18,14 @@ Route to page:
 Route from page:
 * `POST /login`
 
-## /signup
+## /register
 This page displays a signup form.
 
 Route to page:
-* `GET /signup`
+* `GET /register`
 
 Route from page:
-* `POST /signup`
+* `POST /register`
 
 ## /logout
 
@@ -33,47 +33,46 @@ Route from page (redirects to '/'):
 * `POST /logout`
 
 ## /
-This page displays the ten most recent questions and their votes, as well as a navigation bar with login/signup and/or logout buttons. This page displays a `Ask question` button on the top right below the navbar.
+This page displays a list of existing questions as well as a navigation bar with login/register/demo-user and/or logout buttons. This page displays a `Ask question` button on the top right below the navbar.
 
 Route to page:
 * `GET /`
 
-## /question
+## /questions/add
 Route to page (form to submit question):
-* `GET /question`
+* `GET /questions/add`
 
 Route from page (submit question, redirect to /question/:id):
-* `POST /question`
+* `POST /questions/add`
 
 ## /question/:id
 
+This page displays an existing question and it's corresponding answers
+
 Route to page:
-* `GET /question/:id`
+* `GET /questions/:id`
 
 Routes from page:
-* `POST /question/:id/upvote`
-* `POST /question/:id/downvote`
-* `POST /question/:id/delete`
-* `POST /question/:id/edit`
+* `POST /questions/:id/delete`
+* `POST /questions/:id/edit`
+* `POST /questions/:id/vote`
 
-## /question/:id/answer
+## /questions/:id/answer/add
+
 Route to page (form to submit answer):
-* `GET /question/:id/answer`
+* `GET /questions/:id/answer/add`
 
 Route from page (submit answer, redirect to /question/:id):
-* `POST /question/:id/answer`
+* `POST /questions/:id/answer/add`
 
 
-## /answer/:id
+## /answers/:id
 
 Routes from page:
-* `POST /answer/:id/upvote`
-* `POST /answer/:id/downvote`
-* `DELETE /api/answers/:id`
-* `POST /answer/:id/edit`
 
-## /result
-Route to page:
-* `GET /result/search?={encoded_search_term}`
+* `PUT /answers/:id`
+* `DELETE /answers/:id`
+* `POST /answers/:id/vote`
+
 
 
