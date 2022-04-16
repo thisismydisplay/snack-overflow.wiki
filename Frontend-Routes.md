@@ -61,7 +61,7 @@ Route to page:
 Routes from page:
 * `POST /questions/:id/delete`
 * `POST /questions/:id/edit`
-* `POST /questions/:id/vote`
+* `POST /questions/:id/vote` (API)
 
 ## /questions/:id/answer/add
 
@@ -76,9 +76,9 @@ Route from page (submit answer, redirect to /question/:id):
 
 Routes from page:
 
-* `PUT /answers/:id`
-* `DELETE /answers/:id`
-* `POST /answers/:id/vote`
+* `PUT /answers/:id` (API)
+* `DELETE /answers/:id` (API)
+* `POST /answers/:id/vote` (API)
 
 
 
