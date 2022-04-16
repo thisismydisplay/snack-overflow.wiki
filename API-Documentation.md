@@ -7,7 +7,10 @@ A logged in user may delete or edit one of their own answers, changing or removi
 * `DELETE /answers/:id`
 
 ## Votes
-A logged in user can upvote or downvote an answer with visible confirmation without causing a refresh/redirect.  A logged in user can remove upvotes or downvotes on an answer with visible confirmation without causing a refresh/redirect.  These changes are reflected in the database.  On load, a logged in user's existing votes will display on the page.
+A logged in user can upvote or downvote an answer or question with visible confirmation without causing a refresh/redirect.  A logged in user can remove upvotes or downvotes on an answer or question with visible confirmation without causing a refresh/redirect.  These changes are reflected in the database.  On load, a logged in user's existing votes will display on the page.
+
+* `GET /question/:id/vote`
+* `POST /question/:id/vote`
 
 * `GET /answers/:id/vote`
 * `POST /answers/:id/vote`
