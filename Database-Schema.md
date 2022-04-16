@@ -22,6 +22,11 @@
 <td>not null, unique</td>
 </tr>
 <tr>
+<td>hashedPassword</td>
+<td>string.binary</td>
+<td>not null, unique</td>
+</tr>
+<tr>
 <td>email</td>
 <td>string</td>
 <td>not null, unique</td>
