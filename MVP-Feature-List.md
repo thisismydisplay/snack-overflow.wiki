@@ -8,7 +8,7 @@ Snack Overflow, a Stack Overflow clone, is a community website for users to ask 
 * Users can navigate the site and access features with a demo log in.
 * Users can't use some features without being logged in (e.g., posting & up/down votes).
 * Logged in users are directed to Top Questions.
-* Logged out users are taken to splash/search page.
+* Logged out users are taken to Top Questions.
 
 ## 2. Hosting on Heroku
 
@@ -46,10 +46,10 @@ Snack Overflow, a Stack Overflow clone, is a community website for users to ask 
 * Link to Wiki docs
 
 ## 8. Bonus Features
+* Dynamic Search
 * Question Categories
 * Comments on Questions and Answers
 * Polymorphic Upvote/Downvote on Questions, Answers, and Comments
 * 'Code Snippets' as formatted blocks
 * Edit and Delete Questions, Answers, and Comments
-* Dynamic Search
 * Additional API routes and dynamic page content for CRUD operations
