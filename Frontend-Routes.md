@@ -1,9 +1,9 @@
 # Navbar
 A navbar is displayed across all pages of the app, and contains links to:
 * `GET /login`
-* `GET /signup`
+* `GET /register`
 * `GET /logout`
-* `GET /result`
+
 
 # User-facing routes
 
