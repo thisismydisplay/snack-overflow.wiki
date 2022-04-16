@@ -38,6 +38,12 @@ This page displays a list of existing questions as well as a navigation bar with
 Route to page:
 * `GET /`
 
+## /questions
+Same as /. This page displays a list of existing questions as well as a navigation bar with login/register/demo-user and/or logout buttons. This page displays a `Ask question` button on the top right below the navbar.
+
+Route to page:
+* `GET /questions`
+
 ## /questions/add
 Route to page (form to submit question):
 * `GET /questions/add`
