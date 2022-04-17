@@ -1,5 +1,6 @@
 # Entity Relationship Diagram
-![snack-overflow-schema](https://user-images.githubusercontent.com/66559149/162085827-9d2c952b-10c4-4591-9280-8365b4c5cb02.png)
+
+![schema-with-hashedPass](https://user-images.githubusercontent.com/66559149/163726582-d67013aa-2007-4f47-9f55-fde71d416608.png)
 
 ## users
 <table role="table">
