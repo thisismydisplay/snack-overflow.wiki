@@ -1,6 +1,6 @@
 # Snack Overflow
 
-Stack Overflow clone, is an application that allows users to publicly ask questions and answers that can be viewed and liked by other users. It was made with CSS, Pug and Javascript. 
+Stack Overflow clone, is an application that allows users to publicly ask food-related questions and answers that can be viewed, liked and answered by other users. It was primarily made using CSS, Pug and Javascript. 
 
 ## [MVP Feature List](https://github.com/thisismydisplay/snack-overflow/wiki/MVP-Feature-List)
 List of features needed for the minimum viable product, MVP
