@@ -40,8 +40,6 @@ Snack Overflow, a Stack Overflow clone, is a community website for users to ask 
 * How to start development environment
 * Overview of technologies used
 * Discussion of features and implementation
-* Discussion of challenges faced in development and how they were solved
-* Code snippets highlighting interesting feature implementation
 * Link to live site
 * Link to Wiki docs
 
